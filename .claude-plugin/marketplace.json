@@ -1,0 +1,12 @@
+{
+  "name": "wan22-tools",
+  "description": "Run Wan2.2 video generation from Claude Code",
+  "owner": { "name": "Your Name" },
+  "plugins": [
+    {
+      "name": "wan22-video",
+      "source": "./plugins/wan22-video",
+      "description": "Text, image, speech and character animation video generation with your local Wan2.2"
+    }
+  ]
+}
